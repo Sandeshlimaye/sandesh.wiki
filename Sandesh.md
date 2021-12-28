@@ -1,4 +1,0 @@
-|SL.NO|PROJECT/IDEAS|FUNCTION\WORKING|COMPONENTS|MECHANISM PRICIPLE|LINK /Site|TEAM NUMBER  ROLL NO AND NAME|
-|-----|------------|----------------|---------|--------------------|----------|--------------------------------|
-|1| stacking machine|they are driven by pulleys which in turn are driven by dc morts the motors and gear are coupled by fluid coupling|conveyor belts|DC motors|WIKIPEDIA|group no (6) 337 sandesh limaye
-|2|it is used in stacker for movement on the track of narrow gauge or broad|enabling it to move around the stockyard as required.for this purpose,traction motors powered by direct current DC are connected by bevel gears to between 12 and 24 wheels|rail track for stacker|DC direct current|wikipedia|
